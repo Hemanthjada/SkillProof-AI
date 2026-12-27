@@ -1,0 +1,252 @@
+
+/* SkillProof-AI candidate dashboard layout fixes */
+
+.dashboard-layout {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+  background: #0b1118;
+}
+
+.sidebar {
+  width: 270px;
+  min-width: 270px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: sticky;
+  top: 0;
+  padding: 22px 16px;
+  scrollbar-width: thin;
+  scrollbar-color: #294451 transparent;
+}
+
+.sidebar::-webkit-scrollbar,
+.dashboard-main::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb,
+.dashboard-main::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #294451;
+}
+
+.sidebar-nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 0;
+}
+
+.sidebar-bottom {
+  flex-shrink: 0;
+  margin-top: auto;
+  padding-top: 15px;
+  background: #0b1118;
+}
+
+.dashboard-main {
+  min-width: 0;
+  height: 100vh;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 30px;
+  scroll-behavior: smooth;
+}
+
+.dashboard-main button {
+  min-height: 40px;
+  padding: 10px 17px;
+  border: 1px solid rgba(66, 230, 180, 0.3);
+  border-radius: 7px;
+  background: linear-gradient(
+    135deg,
+    rgba(66, 230, 180, 0.15),
+    rgba(75, 157, 255, 0.12)
+  );
+  color: #65e8c0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.22s ease;
+}
+
+.dashboard-main button:hover {
+  transform: translateY(-2px);
+  border-color: #42e6b4;
+  background: rgba(66, 230, 180, 0.2);
+  box-shadow: 0 5px 20px rgba(66, 230, 180, 0.1);
+}
+
+.dashboard-main button:active {
+  transform: translateY(0);
+}
+
+.dashboard-main button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.dashboard-main .welcome-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-main .section-heading {
+  margin-bottom: 18px;
+}
+
+.dashboard-main .primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.sidebar .nav-item {
+  flex-shrink: 0;
+  min-height: 45px;
+}
+
+.sidebar .logout-button {
+  width: 100%;
+  min-height: 42px;
+  margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 225px;
+    min-width: 225px;
+  }
+
+  .dashboard-main {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard-layout {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    max-height: 310px;
+    overflow-y: auto;
+  }
+
+  .sidebar-nav {
+    max-height: 180px;
+  }
+
+  .sidebar-bottom {
+    position: sticky;
+    bottom: 0;
+    padding: 12px 0;
+  }
+
+  .dashboard-main {
+    height: auto;
+    min-height: 70vh;
+    overflow: visible;
+    padding: 18px 14px 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-layout *,
+  .dashboard-layout *::before,
+  .dashboard-layout *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* FIX: Sidebar horizontal overflow and double scrollbars */
+
+.dashboard-layout {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sidebar {
+  box-sizing: border-box;
+  flex: 0 0 270px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sidebar-nav {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: hidden !important;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-gutter: stable;
+}
+
+.sidebar-nav .nav-item {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.sidebar-bottom {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.sidebar-bottom button,
+.sidebar-bottom .logout-button {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.dashboard-main {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    flex-basis: 225px;
+  }
+}
+
+@media (max-width: 620px) {
+  .sidebar {
+    flex: 0 0 auto;
+    width: 100%;
+    max-height: 310px;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .sidebar-nav {
+    max-height: 180px;
+  }
+}

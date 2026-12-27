@@ -1,0 +1,446 @@
+
+.register-screen,
+.registration-success-screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 18px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(0, 190, 255, 0.15), transparent 40%),
+    radial-gradient(ellipse at 85% 85%, rgba(125, 65, 255, 0.16), transparent 40%),
+    #070d1b;
+  color: #f5f8ff;
+  font-family: inherit;
+}
+
+.register-card,
+.registration-success-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 36px;
+  border: 1px solid rgba(87, 190, 255, 0.22);
+  border-radius: 22px;
+  background: rgba(14, 25, 46, 0.88);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45),
+    0 0 35px rgba(0, 185, 255, 0.08);
+  backdrop-filter: blur(20px);
+}
+
+.register-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #f5f8ff;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.register-brand-icon {
+  color: #35dfff;
+  font-size: 30px;
+}
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.register-eyebrow {
+  color: #38dfff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.register-heading h1 {
+  margin: 10px 0;
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.register-heading p {
+  margin: 0;
+  color: #9eafca;
+  font-size: 14px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.register-form label {
+  margin-top: 7px;
+  color: #dce8fa;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.register-form input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  border: 1px solid rgba(132, 166, 210, 0.23);
+  border-radius: 9px;
+  outline: none;
+  background: rgba(5, 14, 29, 0.8);
+  color: #ffffff;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.register-form input::placeholder {
+  color: #71829e;
+}
+
+.register-form input:focus {
+  border-color: #32d8ff;
+  box-shadow: 0 0 0 3px rgba(50, 216, 255, 0.1);
+}
+
+.register-password-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.register-password-field input {
+  flex: 1;
+  min-width: 0;
+}
+
+.register-password-field button {
+  border: none;
+  background: transparent;
+  color: #3bdcff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.register-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #078edb, #16c8ee);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.register-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 185, 255, 0.25);
+}
+
+.register-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-back {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 23px;
+  color: #9eafca;
+  font-size: 13px;
+}
+
+.register-back button {
+  border: none;
+  background: transparent;
+  color: #38dfff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-security {
+  margin-top: 25px;
+  text-align: center;
+  color: #8295b3;
+  font-size: 11px;
+}
+
+.register-error {
+  margin-bottom: 15px;
+  padding: 11px 13px;
+  border: 1px solid rgba(255, 95, 110, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 70, 90, 0.1);
+  color: #ff9ca7;
+  font-size: 13px;
+}
+
+.registration-success-card {
+  max-width: 390px;
+  text-align: center;
+}
+
+.registration-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border: 1px solid rgba(45, 230, 170, 0.4);
+  border-radius: 50%;
+  background: rgba(45, 230, 170, 0.12);
+  color: #43e6b0;
+  font-size: 35px;
+}
+
+.registration-success-card h2 {
+  color: white;
+  font-size: 25px;
+}
+
+.registration-success-card p {
+  color: #a9bad3;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.registration-success-card .registered-email {
+  color: #43dfff;
+  overflow-wrap: anywhere;
+}
+
+.registration-success-card button {
+  width: 100%;
+  height: 46px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #078edb, #16c8ee);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .register-card,
+  .registration-success-card {
+    padding: 25px 20px;
+  }
+
+  .register-heading h1 {
+    font-size: 26px;
+  }
+}
+
+/* 3D CRYSTAL BACKGROUND */
+
+.register-screen {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 50%, #082b60 0%, #03152f 48%, #010817 100%);
+}
+
+.register-crystal-scene {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  perspective: 1000px;
+}
+
+.crystal-sphere {
+  position: absolute;
+  width: min(420px, 75vw);
+  height: min(420px, 75vw);
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  background:
+    radial-gradient(circle at 30% 25%, #a9f5ff 0%, transparent 12%),
+    conic-gradient(
+      from 30deg,
+      #063b9c,
+      #08c9ff,
+      #1648b9,
+      #7beaff,
+      #0753c9,
+      #061b65,
+      #08c9ff,
+      #063b9c
+    );
+  box-shadow:
+    0 0 35px #008cff,
+    0 0 90px rgba(0, 145, 255, 0.7),
+    inset -25px -25px 60px #010c35,
+    inset 20px 15px 50px #75eaff;
+  animation: crystalRotate 18s linear infinite,
+             crystalFloat 6s ease-in-out infinite;
+  opacity: 0.65;
+}
+
+.crystal-sphere::before,
+.crystal-sphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(100, 224, 255, 0.8);
+  transform: rotateY(60deg) rotateX(25deg);
+  box-shadow: 0 0 25px #00aeff;
+}
+
+.crystal-sphere::after {
+  transform: rotateY(-60deg) rotateX(-25deg);
+}
+
+.crystal-facet {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    rgba(116, 237, 255, 0.45),
+    rgba(0, 76, 255, 0.08),
+    rgba(4, 15, 75, 0.35)
+  );
+  border: 1px solid rgba(122, 226, 255, 0.3);
+}
+
+.facet-one {
+  clip-path: polygon(50% 0, 100% 30%, 50% 50%);
+}
+
+.facet-two {
+  clip-path: polygon(50% 0, 50% 50%, 0 30%);
+}
+
+.facet-three {
+  clip-path: polygon(0 30%, 50% 50%, 10% 100%);
+}
+
+.facet-four {
+  clip-path: polygon(100% 30%, 90% 100%, 50% 50%);
+}
+
+.facet-five {
+  clip-path: polygon(10% 100%, 50% 50%, 90% 100%);
+}
+
+.facet-six {
+  clip-path: polygon(50% 0, 90% 100%, 10% 100%);
+}
+
+.crystal-orbit {
+  position: absolute;
+  width: min(550px, 90vw);
+  height: 170px;
+  border: 2px solid rgba(0, 190, 255, 0.75);
+  border-radius: 50%;
+  box-shadow: 0 0 20px #008cff;
+  transform: rotate(-25deg);
+  animation: orbitGlow 4s ease-in-out infinite alternate;
+}
+
+.crystal-orbit-two {
+  transform: rotate(55deg);
+  width: min(620px, 95vw);
+  height: 210px;
+  border-color: rgba(89, 115, 255, 0.65);
+  animation-delay: 1.5s;
+}
+
+.crystal-particle {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #8ceeff;
+  box-shadow: 0 0 15px 4px #008cff;
+  animation: particleFloat 5s ease-in-out infinite;
+}
+
+.particle-one { top: 18%; left: 18%; }
+.particle-two { top: 30%; right: 16%; animation-delay: 1s; }
+.particle-three { bottom: 20%; left: 25%; animation-delay: 2s; }
+.particle-four { bottom: 25%; right: 20%; animation-delay: 0.5s; }
+.particle-five { top: 12%; right: 35%; animation-delay: 1.5s; }
+.particle-six { bottom: 12%; left: 48%; animation-delay: 2.5s; }
+
+.register-card {
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background: rgba(2, 17, 43, 0.88);
+  border: 1px solid rgba(48, 202, 255, 0.55);
+  box-shadow: 0 0 35px rgba(0, 145, 255, 0.2);
+}
+
+.register-top-back {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+@keyframes crystalRotate {
+  from {
+    transform: rotateX(15deg) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(15deg) rotateY(360deg);
+  }
+}
+
+@keyframes crystalFloat {
+  0%, 100% { translate: 0 -12px; }
+  50% { translate: 0 12px; }
+}
+
+@keyframes orbitGlow {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+@keyframes particleFloat {
+  0%, 100% { transform: translateY(0); opacity: 0.4; }
+  50% { transform: translateY(-35px); opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .crystal-sphere {
+    width: 280px;
+    height: 280px;
+  }
+
+  .crystal-orbit {
+    width: 350px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crystal-sphere,
+  .crystal-orbit,
+  .crystal-particle {
+    animation: none;
+  }
+}
