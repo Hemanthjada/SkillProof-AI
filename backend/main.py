@@ -37,7 +37,10 @@ app = FastAPI(
 # Frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://skill-proof-ai-zeta.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -83,8 +86,8 @@ def database_health():
             "database": "skillproof_db"
         }
 
-    except Exception as e:
+    except Exception:
         return {
             "status": "error",
-            "detail": str(e)
+            "detail": "Database connection failed"
         }
