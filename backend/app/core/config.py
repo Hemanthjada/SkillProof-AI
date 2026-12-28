@@ -1,8 +1,13 @@
 
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+# Locate backend/.env explicitly
+BASE_DIR = Path(__file__).resolve().parents[2]
+ENV_FILE = BASE_DIR / ".env"
+
+load_dotenv(dotenv_path=ENV_FILE)
 
 SECRET_KEY = os.getenv("SECRET_KEY")
 ALGORITHM = os.getenv("ALGORITHM", "HS256")
@@ -12,4 +17,6 @@ ACCESS_TOKEN_EXPIRE_MINUTES = int(
 )
 
 if not SECRET_KEY:
-    raise RuntimeError("SECRET_KEY is missing from .env")
+    raise RuntimeError(
+        f"SECRET_KEY is missing. Check your environment file: {ENV_FILE}"
+    )

@@ -1,7 +1,8 @@
+
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://127.0.0.1:8000",
+  baseURL: "https://skill-proof-ai-backend-2026.vercel.app",
   headers: {
     "Content-Type": "application/json",
   },
